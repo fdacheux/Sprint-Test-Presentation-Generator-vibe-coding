@@ -1,0 +1,6 @@
+{
+  "name": "Sprint Test Presentation Generator",
+  "description": "Standalone sprint test report and presentation generator that transforms test campaign tables and process retrospectives into executive slides, developer triage views, and management summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
